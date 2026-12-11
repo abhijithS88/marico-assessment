@@ -1,7 +1,1 @@
-fastapi==0.165.2
-uvicorn==0.56.0
-pymysql==1.2.4
-httpx==0.29.0
-openpyxl==3.1.5
-python-dotenv==1.2.4
-pytest==9.2.0
+requirements/python.txt
